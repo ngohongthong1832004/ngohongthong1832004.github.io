@@ -492,6 +492,14 @@ const Home = () => {
                         <div className="publication-card">
                             <div className="publication-info">
                                 <h3>
+                                    YSC-2025
+                                    <span className="publication-title">Intelligent multi-Agent financial Information System based on Lang-graph</span>
+                                </h3>
+                            </div>
+                        </div>
+                        <div className="publication-card">
+                            <div className="publication-info">
+                                <h3>
                                     YSC-2024
                                     <span className="publication-title">Building curriculum management software for Industrial University of Ho Chi Minh city</span>
                                 </h3>
