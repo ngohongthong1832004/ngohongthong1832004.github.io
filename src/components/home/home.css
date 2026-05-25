@@ -628,12 +628,16 @@ body {
     background: linear-gradient(90deg, transparent, #d1d1d1, transparent);
 }
 
+.awards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
 .scholarship-card {
     background: rgba(255, 255, 255, 0.05);
     border-radius: 12px;
     padding: 2rem;
-    max-width: 600px;
-    margin: 0 auto;
     transition: all 0.3s ease;
 }
 
@@ -658,6 +662,83 @@ body {
 .scholarship-info p {
     color: #a0a0a0;
     font-size: 1.1rem;
+}
+
+/* Project Info Enhancements */
+.project-info h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.project-info h3 a {
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: #a0a0a0;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 4px;
+    padding: 0.2rem 0.6rem;
+    align-self: flex-start;
+    transition: all 0.3s ease;
+}
+
+.project-info h3 a:hover {
+    color: #fff;
+    border-color: rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.08);
+}
+
+.project-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.25rem 0;
+}
+
+.project-highlights li {
+    color: #b3b3b3;
+    margin-bottom: 0.6rem;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.project-highlights li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #d1d1d1;
+}
+
+.project-tools h4 {
+    font-size: 0.85rem;
+    color: #808080;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.tools-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.tool-tag {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 4px;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.8rem;
+    color: #a0a0a0;
+    transition: all 0.2s ease;
+}
+
+.tool-tag:hover {
+    background: rgba(255,255,255,0.12);
+    color: #d1d1d1;
 }
 
 /* Scroll to Top Button */
