@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Home from './components/home';
 // import Auth from './components/auth';
 import Login from "./components/login";
@@ -19,6 +20,7 @@ const App:React.FC = () => {
           {/* <Route path="/auth" Component={Auth} /> */}
         </Routes>
       </Router>
+      <Analytics />
     </div>
   )
 }
