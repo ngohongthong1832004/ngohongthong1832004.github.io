@@ -368,6 +368,132 @@ const Home = () => {
                                         </div>
                                     </div>
                                 </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            CDC Pipeline — PostgreSQL → Kafka → ClickHouse
+                                            <a href="https://github.com/ngohongthong1832004/CDC-Postgres-Kafka-ClickHouse" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Built a real-time Change Data Capture (CDC) pipeline streaming row-level changes from PostgreSQL into a ClickHouse data mart via Kafka.</li>
+                                            <li>Used Debezium-style CDC connectors to capture inserts/updates/deletes with low latency and guaranteed ordering.</li>
+                                            <li>Modeled the target data mart in ClickHouse for fast analytical queries and incremental merges.</li>
+                                            <li>Role: Data Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">PostgreSQL</span>
+                                                <span className="tool-tag">Kafka</span>
+                                                <span className="tool-tag">CDC / Debezium</span>
+                                                <span className="tool-tag">ClickHouse</span>
+                                                <span className="tool-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            Streaming Pipeline — Kafka → Spark → Amazon Redshift
+                                            <a href="https://github.com/ngohongthong1832004/streaming-kafka-spark-redshift" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Designed a streaming data pipeline ingesting events through Kafka, transforming with Spark Structured Streaming, and loading into Amazon Redshift.</li>
+                                            <li>Implemented scalable stream processing for near real-time analytics on a cloud data warehouse.</li>
+                                            <li>Optimized Redshift load patterns for downstream BI and reporting workloads.</li>
+                                            <li>Role: Data Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">Apache Kafka</span>
+                                                <span className="tool-tag">PySpark</span>
+                                                <span className="tool-tag">Amazon Redshift</span>
+                                                <span className="tool-tag">AWS</span>
+                                                <span className="tool-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            Lakehouse ELT — MinIO + Spark + ClickHouse on Airflow
+                                            <a href="https://github.com/ngohongthong1832004/minio-spark-clickhouse" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Built an ELT lakehouse pipeline orchestrated by Apache Airflow, using MinIO as object storage and Spark for distributed transformation.</li>
+                                            <li>Landed curated data into ClickHouse for high-performance analytical querying.</li>
+                                            <li>Authored DAGs to schedule and monitor multi-stage extract, load, and transform jobs.</li>
+                                            <li>Role: Data Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">Apache Airflow</span>
+                                                <span className="tool-tag">MinIO</span>
+                                                <span className="tool-tag">PySpark</span>
+                                                <span className="tool-tag">ClickHouse</span>
+                                                <span className="tool-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            Social Media Sentiment Pipeline
+                                            <a href="https://github.com/ngohongthong1832004/Social-Media-Sentiment-Pipeline" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Built a semi-streaming pipeline that ingests social media data and predicts sentiment in near real time using an ML model.</li>
+                                            <li>Combined batch and streaming processing to balance throughput and latency for continuous inference.</li>
+                                            <li>Integrated a sentiment classification model into the processing flow for live analytics.</li>
+                                            <li>Role: Data Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">Apache Kafka</span>
+                                                <span className="tool-tag">PySpark</span>
+                                                <span className="tool-tag">Python</span>
+                                                <span className="tool-tag">NLP / Sentiment Model</span>
+                                                <span className="tool-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            CI/CD & Monitoring Platform
+                                            <a href="http://pines.studio:9090" target="_blank" rel="noopener noreferrer">Live</a>
+                                            <a href="https://github.com/ngohongthong1832004/CICD-gitlab-githubAction-Ubuntu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Set up end-to-end CI/CD using GitHub Actions and GitLab Runner on self-hosted Ubuntu servers.</li>
+                                            <li>Deployed Prometheus-based monitoring with automated email alerting for service health and infrastructure metrics.</li>
+                                            <li>Automated build, test, and deployment workflows to streamline delivery and reduce downtime.</li>
+                                            <li>Role: DevOps / Data Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">GitHub Actions</span>
+                                                <span className="tool-tag">GitLab Runner</span>
+                                                <span className="tool-tag">Prometheus</span>
+                                                <span className="tool-tag">Ubuntu / Linux</span>
+                                                <span className="tool-tag">Docker</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </>
                         ) : (
                             <>
@@ -426,6 +552,59 @@ const Home = () => {
                                                 <span className="tool-tag">Text-to-Speech</span>
                                                 <span className="tool-tag">Speech-to-Text</span>
                                                 <span className="tool-tag">OpenCV</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            Financial Chat Agent — LangGraph RAG + Text-to-SQL
+                                            <a href="https://chatbot-finacial-langgraph.vercel.app" target="_blank" rel="noopener noreferrer">Live</a>
+                                            <a href="https://github.com/ngohongthong1832004/chatbot-finacial-langgraph" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Built a multi-agent financial chatbot using LangGraph to orchestrate retrieval-augmented generation (RAG) and natural-language-to-SQL query generation.</li>
+                                            <li>Designed an agentic workflow that routes user questions to document retrieval or database querying, then synthesizes grounded answers.</li>
+                                            <li>Implemented automatic SQL generation against a financial database for analytical questions, with results fed back into the LLM for explanation.</li>
+                                            <li>Published as part of YSC-2025 research on intelligent multi-agent financial information systems.</li>
+                                            <li>Role: AI Engineer</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">LangGraph</span>
+                                                <span className="tool-tag">RAG</span>
+                                                <span className="tool-tag">Text-to-SQL</span>
+                                                <span className="tool-tag">LLM Integration</span>
+                                                <span className="tool-tag">FastAPI</span>
+                                                <span className="tool-tag">Vercel</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="project-card">
+                                    <div className="project-info">
+                                        <h3>
+                                            Breast Cancer Detection — Deep Learning Research
+                                            <a href="https://www.kaggle.com/code/bappine/dataset-ddms-breast-cancer-ung-th-dz" target="_blank" rel="noopener noreferrer">Kaggle</a>
+                                        </h3>
+                                        <ul className="project-highlights">
+                                            <li>Researched and trained deep learning models on the DDSM mammography dataset for breast cancer detection.</li>
+                                            <li>Experimented with pretrained CNN architectures and transfer learning to classify malignant vs. benign cases.</li>
+                                            <li>Evaluated model performance with medical-imaging-appropriate metrics and published the notebook on Kaggle.</li>
+                                            <li>Role: Machine Learning Engineer / Researcher</li>
+                                        </ul>
+                                        <div className="project-tools">
+                                            <h4>Tools Used:</h4>
+                                            <div className="tools-list">
+                                                <span className="tool-tag">PyTorch</span>
+                                                <span className="tool-tag">Transfer Learning</span>
+                                                <span className="tool-tag">Computer Vision</span>
+                                                <span className="tool-tag">DDSM Dataset</span>
+                                                <span className="tool-tag">Kaggle</span>
                                             </div>
                                         </div>
                                     </div>
